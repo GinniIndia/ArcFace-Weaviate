@@ -1,0 +1,7 @@
+gradio
+numpy
+Pillow
+scikit-learn
+onnxruntime
+insightface
+weaviate-client
